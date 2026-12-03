@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1] — 2026-12-03
+
+New package name: `sdk-generator/redsys-sdk`. The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization; install it with `composer require sdk-generator/redsys-sdk`. The package declares `replace: dmorenof/redsys-sdk`, and `dmorenof/redsys-sdk` is abandoned in favour of the new name. Requires `sdk-generator/sdk-runtime` `^1.15.0` (the new name of `dmorenof/sdk-runtime`). The namespace and the code are unchanged.
+
 ## [0.1.0]
 
 First release. Redsys TPV Virtual for PHP 8.4 on `dmorenof/sdk-runtime` ^1.12.0:

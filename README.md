@@ -1,6 +1,6 @@
 # Redsys SDK
 
-Redsys (TPV Virtual) payments from PHP 8.4, on [sdk-runtime](https://github.com/dmorenof/sdk-runtime): redirection and
+Redsys (TPV Virtual) payments from PHP 8.4, on [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): redirection and
 REST (with 3-D Secure), the operations a shop uses, requests signed with `HMAC_SHA512_V2`, and answers and notifications
 verified before anything in them is read.
 
@@ -90,4 +90,4 @@ CVV2 123, 3-D Secure code 123456) is Redsys's, public, and for the test environm
 
 ## Requirements
 
-PHP 8.4 or later, `ext-openssl`, `dmorenof/sdk-runtime` 1.12 or later.
+PHP 8.4 or later, `ext-openssl`, `sdk-generator/sdk-runtime` 1.12 or later.
