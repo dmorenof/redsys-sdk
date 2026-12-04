@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace Redsys\Dto;
 
-use Dmorenof\SdkRuntime\DTO;
+use SDKGenerator\Runtime\DTO;
 
 /**
  * The 3-D Secure (EMV 3DS) data of a REST operation, in both directions. Fields Redsys adds are kept in `additionalProperties()`.

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace Redsys\Dto;
 
-use Dmorenof\SdkRuntime\DTO;
+use SDKGenerator\Runtime\DTO;
 use Redsys\ResponseCodes;
 
 /**

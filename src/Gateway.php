@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace Redsys;
 
-use Dmorenof\SdkRuntime\Configuration;
+use SDKGenerator\Runtime\Configuration;
 use Redsys\Dto\Emv3ds;
 use Redsys\Dto\Envelope;
 use Redsys\Dto\Parameters;
