@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace Redsys;
 
-use Dmorenof\SdkRuntime\ApiClient;
+use SDKGenerator\Runtime\ApiClient;
 use Redsys\Dto\Envelope;
 
 /**

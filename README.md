@@ -68,7 +68,7 @@ Operations: `authorise`, `preauthorise`, `confirmPreauthorisation`, `partiallyCo
 `authenticate`, `confirmAuthentication`, and `operate($parameters, TransactionType)` for any other.
 A refusal of Redsys (`errorCode`) is a `RedsysException`; an HTTP failure is the runtime's `ApiException`.
 
-HTTP is the runtime's: pass a `Dmorenof\SdkRuntime\Configuration` to `new Gateway(...)` for timeouts, a proxy, retries or middleware.
+HTTP is the runtime's: pass a `SDKGenerator\Runtime\Configuration` to `new Gateway(...)` for timeouts, a proxy, retries or middleware.
 
 ## What is verified, and what is not
 

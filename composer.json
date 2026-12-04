@@ -7,7 +7,7 @@
         "php": ">=8.4",
         "ext-json": "*",
         "ext-openssl": "*",
-        "sdk-generator/sdk-runtime": "^1.15.0"
+        "sdk-generator/sdk-runtime": "^2.0.0"
     },
     "replace": {
         "dmorenof/redsys-sdk": "self.version"

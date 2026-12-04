@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace Redsys\Tests;
 
-use Dmorenof\SdkRuntime\Configuration;
+use SDKGenerator\Runtime\Configuration;
 use GuzzleHttp\Client as Guzzle;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
@@ -194,7 +194,7 @@ final class GatewayTest extends TestCase
     public function testAnHttpErrorIsTheRuntimesException(): void
     {
         $gateway = $this->gateway(new Response(503, [], 'unavailable'));
-        $this->expectException(\Dmorenof\SdkRuntime\ApiException::class);
+        $this->expectException(\SDKGenerator\Runtime\ApiException::class);
         $gateway->authorise(self::payment());
     }
 
